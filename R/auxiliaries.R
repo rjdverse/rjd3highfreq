@@ -370,3 +370,62 @@
     return(list())
   }
 }
+
+
+#' Check whether the installed Java version is supported
+#'
+#' Checks the currently installed Java version against the minimum Java
+#' version required by the package. Adopted from the rjd3jars package.
+#'
+#' If the installed Java version is equal to or greater than
+#' \code{minimal_java_version}, the function returns \code{TRUE}. Otherwise,
+#' it returns \code{FALSE} and, unless suppressed, displays a message
+#' describing the installed and required Java versions.
+#'
+#' @param silent Logical scalar indicating whether a message should be
+#'   suppressed when the installed Java version is too old. If \code{TRUE},
+#'   no message is displayed. Defaults to \code{TRUE}.
+#' @param startup Logical scalar indicating whether a diagnostic message should
+#'   be emitted as a package startup message when \code{silent = FALSE}.
+#'   If \code{TRUE}, the message
+#' @export
+
+check_java_version <- function(silent = TRUE, startup = TRUE) {
+
+    minimal_java_version <- 50001 # 21L
+
+    get_java_version <- function() {
+        ### Find out, which Java version is installed
+        ### Adopted from the rjd3jars package
+
+        jversion <- rJava::.jcall(
+            obj = "java.lang.System",
+            returnSig = "S",
+            method = "getProperty",
+            "java.version"
+        ) |>
+            gsub(pattern = "^1\\.", replacement = "")
+        jversion <- as.integer(regmatches(
+            x = jversion,
+            m = regexpr(pattern = "^(\\d+)", text = jversion)
+        ))
+        return(jversion)
+    }
+
+
+    current_java_version <- get_java_version()
+    if (current_java_version >= minimal_java_version) {
+        return(TRUE)
+    }
+    msg_java <- sprintf(
+        "Your java version is %s. %s or higher is needed.",
+        current_java_version,
+        minimal_java_version
+    )
+    if (!silent && startup) {
+        packageStartupMessage(msg_java)
+    } else if (!silent) {
+        message(msg_java)
+    }
+    return(FALSE)
+}

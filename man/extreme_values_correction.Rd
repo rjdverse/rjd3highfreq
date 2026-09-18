@@ -47,6 +47,7 @@ b4, b4g, b9, b9g, b17, b20, c17 and c20.
 }
 }
 \examples{
+\dontshow{if (check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
 extreme_values_correction(rjd3toolkit::ABS$X0.2.09.10.M, 12)
-
+\dontshow{\}) # examplesIf}
 }

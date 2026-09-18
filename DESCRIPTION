@@ -1,7 +1,7 @@
 Package: rjd3highfreq
 Type: Package
 Title: Seasonal Adjustment of High Frequency Data with 'JDemetra+ 3.x'
-Version: 3.0.0
+Version: 3.0.1
 Authors@R: c(
   person("Jean", "Palate", role = c("aut"),
                 email = "palatejean@gmail.com"),
@@ -21,7 +21,8 @@ Authors@R: c(
                  email ="tanguy.barthelemy@insee.fr"),
   person("Karsten", "Webel", role = c("ctb"),
                  email ="karsten.webel@bundesbank.de",
-                 comment = c(ORCID = "0000-0001-5538-5428", "X-11 method")))
+                 comment = c(ORCID = "0000-0001-5538-5428",   
+                 method = "X-11 method" )))
 Description: R interface to 'JDemetra+ 3.x' (<https://github.com/jdemetra>), the time series analysis software. It provides functions for seasonal adjustment of higher-frequency data, including those with multiple or non-integer periodicities. It includes pre-adjustment via the extended airline model and several seasonal decomposition methods: extended airline model based decomposition, extended X-11, and augmented STL.
 Depends:
   R (>= 4.1.0)

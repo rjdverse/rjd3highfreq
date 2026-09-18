@@ -20,7 +20,7 @@
 #'   \item{\code{correction_factors}}{Extreme value correction factors}
 #' }
 #'
-#' @examples
+#' @examplesIf check_java_version(silent = TRUE)
 #' extreme_values_correction(rjd3toolkit::ABS$X0.2.09.10.M, 12)
 #'
 #' @export

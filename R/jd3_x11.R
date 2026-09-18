@@ -44,24 +44,24 @@
 #' is currently no automatic resetting of ill-specified seasonal filters. That is, any specification of seasonal filters that are too long for the given \code{series} will simply produce an error message.
 #' }
 #'
-#' @references Dagum, E. B. and S. Bianconcini (2008). The Henderson Smoother in Reproducing Kernel Hilbert Space. Journal of Business and Economic Statistics 26 (4), 536--545. \url{https://doi.org/10.1198/073500107000000322}
+#' @references Dagum, E. B. and S. Bianconcini (2008). The Henderson Smoother in Reproducing Kernel Hilbert Space. Journal of Business and Economic Statistics 26 (4), 536--545. \doi{10.1198/073500107000000322}
 #'
-#' Gasser, T. and H.-G. Müller (1979). Kernel Estimation of Regression Functions. In T. Gasser and M. Rosenblatt (Eds), Smoothing Techniques for Curve Estimation, 23--68. Heidelberg: Springer. \url{https://doi.org/10.1007/BFb0098489}
+#' Gasser, T. and H.-G. Müller (1979). Kernel Estimation of Regression Functions. In T. Gasser and M. Rosenblatt (Eds), Smoothing Techniques for Curve Estimation, 23--68. Heidelberg: Springer. \doi{10.1007/BFb0098489}
 #'
 #' Grun-Rehomme, M., F. Guggemos and D. Ladiray (2018). Asymmetric Moving Averages Minimizing Phase Shift. In G. L. Mazzi, D. Ladiray and D. A. Riester (Eds), Handbook on Seasonal Adjustment, 391--413.
 #' Luxembourg: Publications Office of the European Union.
 #'
-#' Proietti, T. and A. Luati (2008). Real Time Estimation in Local Polynomial Regression, with Application to Trend-Cycle Analysis. Annals of Applied Statistics 2 (4), 1523--1553. \url{https://doi.org/10.1214/08-AOAS195}
+#' Proietti, T. and A. Luati (2008). Real Time Estimation in Local Polynomial Regression, with Application to Trend-Cycle Analysis. Annals of Applied Statistics 2 (4), 1523--1553. \doi{10.1214/08-AOAS195}
 #'
 #' Webel, K. (2026). Some Thoughts on Modified X-11 Seasonal Adjustments for Time Series with Complex Seasonality. Deutsche Bundesbank Discussion Paper XX/2026. Forthcoming
 #'
-#' Webel, K. and A. Smyk (2024). Seasonal Adjustment of Infra-Monthly Time Series with JDemetra+. Journal of Official Statistics 40 (4), 783--828. \url{https://doi.org/10.1177/0282423X241277602}
+#' Webel, K. and A. Smyk (2024). Seasonal Adjustment of Infra-Monthly Time Series with JDemetra+. Journal of Official Statistics 40 (4), 783--828. \doi{10.1177/0282423X241277602}
 #'
 #' @return An object of class \code{"hf_decomposition"}. It contains the specified parameters and a matrix that stores the input \code{series} and the final estimates of the seasonally adjusted series (D11),
 #' the trend-cyclical component (D12), the seasonal component (D10), and the irregular component (D13).
 #' @export
 #'
-#' @examples
+#' @examplesIf check_java_version(silent = TRUE)
 #' x11decomp  <- x11plus(
 #' series = rjd3toolkit::ABS$X0.2.09.10.M,
 #' period = 12,
@@ -168,7 +168,7 @@ x11plus <- function(series,
 #' @return An object of the class 'hf_decomposition', containing the decomposition and the parameters
 #' @keywords internal
 #'
-#' @examples
+#' @examplesIf check_java_version(silent = TRUE)
 #' q <- x11plus(rjd3toolkit::ABS$X0.2.09.10.M, 12)
 
 .x11plus_default <- function(series,
@@ -347,7 +347,7 @@ x11plus <- function(series,
 #' @return A numeric array corresponding to the estimated trend.
 #' @export
 #'
-#' @examples
+#' @examplesIf check_java_version(silent = TRUE)
 #' q <- x11plus(rjd3toolkit::ABS$X0.2.09.10.M, 12)
 #'
 #' henderson(q$decomposition$sa, 13)

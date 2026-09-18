@@ -40,10 +40,11 @@ In the traditional calculation of the IC-ratio, no asymmetric filters used for t
 trend estimation (see Ladiray and Quenneville 2001, Table B7).
 }
 \examples{
+\dontshow{if (check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
 series <- rjd3toolkit::Retail$AllOtherGenMerchandiseStores
 ic_ratio(series)
-
+\dontshow{\}) # examplesIf}
 }
 \references{
-Ladiray, D., Quenneville, B. (2001). The Various Tables. In: Seasonal Adjustment with the X-11 Method. Lecture Notes in Statistics, vol 158. Springer, New York, NY. https://doi.org/10.1007/978-1-4613-0175-2_5
+Ladiray, D., Quenneville, B. (2001). The Various Tables. In: Seasonal Adjustment with the X-11 Method. Lecture Notes in Statistics, vol 158. Springer, New York, NY. \doi{10.1007/978-1-4613-0175-2_5}
 }

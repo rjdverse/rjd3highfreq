@@ -63,6 +63,7 @@ If a single period is supplied, the function falls back to
 \code{fractional_airline_decomposition()}.
 }
 \examples{
+\dontshow{if (check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
 series <- rnorm(200)+100
 dual_season <- multi_airline_decomposition(
   series,
@@ -72,4 +73,5 @@ dual_season <- multi_airline_decomposition(
                          by = "days",
                          length.out = length(series))
 )
+\dontshow{\}) # examplesIf}
 }

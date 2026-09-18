@@ -56,6 +56,8 @@ Perform an X-11 like decomposition with any (non-integer) periodicity.
 If trend_coefs are provided, the other trend-settings are ignored and .x11plus_trend() is run.
 }
 \examples{
+\dontshow{if (check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
 q <- x11plus(rjd3toolkit::ABS$X0.2.09.10.M, 12)
+\dontshow{\}) # examplesIf}
 }
 \keyword{internal}
