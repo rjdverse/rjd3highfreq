@@ -392,7 +392,7 @@
 
 check_java_version <- function(silent = TRUE, startup = TRUE) {
 
-    minimal_java_version <- 50001 # 21L
+    minimal_java_version <- 21L
 
     get_java_version <- function() {
         ### Find out, which Java version is installed
