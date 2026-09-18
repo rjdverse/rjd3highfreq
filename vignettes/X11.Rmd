@@ -24,7 +24,7 @@ knitr::opts_chunk$set(
 ```
 
 ```{r java-check, echo=FALSE, results="asis"}
-if (!java21) {  
+if (!java_correct) {  
     cat("  
 This vignette requires Java 21 or newer.   
 The computational examples were therefore skipped.  
