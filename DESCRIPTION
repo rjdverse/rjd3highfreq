@@ -32,7 +32,7 @@ Imports:
   rjd3xjars (>= 0.1.0)
 SystemRequirements: Java (>= 21)
 License: file LICENSE
-URL: https://github.com/rjdverse/rjd3highfreq, https://rjdverse.github.io/rjd3highfreq/, https://rjdverse.github.io/rjd3x11plus
+URL: https://github.com/rjdverse/rjd3highfreq/, https://rjdverse.github.io/rjd3highfreq/
 LazyData: TRUE
 Suggests:
     knitr,

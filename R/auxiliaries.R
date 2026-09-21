@@ -391,41 +391,107 @@
 #' @export
 
 check_java_version <- function(silent = TRUE, startup = TRUE) {
-
     minimal_java_version <- 21L
 
-    get_java_version <- function() {
-        ### Find out, which Java version is installed
-        ### Adopted from the rjd3jars package
+    get_java_executable <- function() {
+        java_home <- Sys.getenv("JAVA_HOME", unset = "")
 
-        jversion <- rJava::.jcall(
-            obj = "java.lang.System",
-            returnSig = "S",
-            method = "getProperty",
-            "java.version"
-        ) |>
-            gsub(pattern = "^1\\.", replacement = "")
-        jversion <- as.integer(regmatches(
-            x = jversion,
-            m = regexpr(pattern = "^(\\d+)", text = jversion)
-        ))
-        return(jversion)
+        if (nzchar(java_home)) {
+            java_name <- if (.Platform$OS.type == "windows") {
+                "java.exe"
+            } else {
+                "java"
+            }
+
+            java <- file.path(java_home, "bin", java_name)
+
+            if (file.exists(java)) {
+                return(java)
+            }
+        }
+
+        java <- Sys.which("java")
+
+        if (!nzchar(java)) {
+            return(NA_character_)
+        }
+
+        java
+    }
+
+
+    get_java_version <- function() {
+        java <- get_java_executable()
+
+        if (is.na(java)) {
+            return(NA_integer_)
+        }
+
+        output <- tryCatch(
+            system2(
+                command = java,
+                args = "-version",
+                stdout = TRUE,
+                stderr = TRUE
+            ),
+            error = function(e) character()
+        )
+
+        if (!length(output)) {
+            return(NA_integer_)
+        }
+
+        output <- paste(output, collapse = " ")
+
+        match <- regexec(
+            'version "([0-9]+)(?:\\.([0-9]+))?',
+            output,
+            perl = TRUE
+        )
+
+        parts <- regmatches(output, match)[[1]]
+
+        if (length(parts) < 2L) {
+            return(NA_integer_)
+        }
+
+        major <- as.integer(parts[2L])
+
+        # Old spelling: Java 8 = 1.8
+        if (major == 1L && length(parts) >= 3L) {
+            major <- as.integer(parts[3L])
+        }
+
+        major
     }
 
 
     current_java_version <- get_java_version()
-    if (current_java_version >= minimal_java_version) {
+
+    valid <- !is.na(current_java_version) &&
+        current_java_version >= minimal_java_version
+
+    if (valid) {
         return(TRUE)
     }
-    msg_java <- sprintf(
-        "Your java version is %s. %s or higher is needed.",
-        current_java_version,
-        minimal_java_version
-    )
-    if (!silent && startup) {
-        packageStartupMessage(msg_java)
-    } else if (!silent) {
-        message(msg_java)
+
+    if (is.na(current_java_version)) {
+        msg <- paste0("Java", minimal_java_version, "or newer was not found.")
+    } else {
+        msg <- sprintf(
+            "Java version %s was found. Java %s or newer is required.",
+            current_java_version,
+            minimal_java_version
+        )
     }
-    return(FALSE)
+
+    if (!silent && startup) {
+        packageStartupMessage(msg)
+    } else if (!silent) {
+        message(msg)
+    }
+
+    FALSE
 }
+
+
