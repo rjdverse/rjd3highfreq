@@ -25,11 +25,4 @@ passed to the static Java factory method \code{DoubleSeq.of()}.
 This function is mainly intended for internal use when passing numeric R
 vectors to Java methods that expect a \code{DoubleSeq}.
 }
-\examples{
-\dontrun{
-x <- c(1.2, 3.4, 5.6)
-jseq <- .r2jd_doubleseq(x)
-}
-
-}
 \keyword{internal}

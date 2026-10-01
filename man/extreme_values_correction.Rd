@@ -32,6 +32,13 @@ extreme_values_correction(
 
 \item{clean_extremities}{boolean indicating if the extremities should be cleaned.}
 }
+\value{
+A numeric matrix with two columns, \code{obs_weight} and
+\code{correction_factors}. If \code{series} is a \code{ts} object, the
+result is returned as a multivariate \code{ts} object with the corresponding
+time attributes. The number of rows corresponds to the observations in
+\code{series}.
+}
 \description{
 'X11' Extreme Values Corrector
 }

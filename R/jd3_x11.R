@@ -167,9 +167,6 @@ x11plus <- function(series,
 #'
 #' @return An object of the class 'hf_decomposition', containing the decomposition and the parameters
 #' @keywords internal
-#'
-#' @examplesIf check_java_version(silent = TRUE)
-#' q <- x11plus(rjd3toolkit::ABS$X0.2.09.10.M, 12)
 
 .x11plus_default <- function(series,
                              period,

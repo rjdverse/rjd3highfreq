@@ -41,6 +41,8 @@
 #' @param col_1 First time series color.
 #' @param col_2 Second time series color.
 #' @param col_3 Third time series color.
+#' @return \code{NULL}, returned invisibly. The function is called for its
+#'   side effect of producing a decomposition plot.
 #' @keywords internal
 #' @exportS3Method plot hf_decomposition
 

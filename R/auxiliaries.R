@@ -44,14 +44,6 @@
 #'   }
 #'
 #' @return The requested component extracted from the UCM result.
-#'
-#' @examples
-#' \dontrun{
-#' # Assume `jucm` is a UcarimaModel Java object
-#'
-#' # Extract the trend component
-#' trend <- .ucm_extract(jucm, "Trend")
-#' }
 #' @keywords internal
 
 .ucm_extract <- function(jrslt, cmp) {
@@ -75,13 +67,6 @@
 #' @details
 #' This function is mainly intended for internal use when passing numeric R
 #' vectors to Java methods that expect a \code{DoubleSeq}.
-#'
-#' @examples
-#' \dontrun{
-#' x <- c(1.2, 3.4, 5.6)
-#' jseq <- .r2jd_doubleseq(x)
-#' }
-#'
 #' @keywords internal
 
 .r2jd_doubleseq <- function(x) {
@@ -374,20 +359,23 @@
 
 #' Check whether the installed Java version is supported
 #'
-#' Checks the currently installed Java version against the minimum Java
-#' version required by the package. Adopted from the rjd3jars package.
+#' Checks whether the Java executable found through \code{JAVA_HOME} or
+#' \code{PATH} satisfies the minimum Java version required by the package.
 #'
-#' If the installed Java version is equal to or greater than
-#' \code{minimal_java_version}, the function returns \code{TRUE}. Otherwise,
-#' it returns \code{FALSE} and, unless suppressed, displays a message
-#' describing the installed and required Java versions.
+#' If the installed Java version is equal to or greater than the required
+#' version, the function returns \code{TRUE}. Otherwise, it returns
+#' \code{FALSE} and, unless suppressed, displays a diagnostic message.
 #'
 #' @param silent Logical scalar indicating whether a message should be
-#'   suppressed when the installed Java version is too old. If \code{TRUE},
-#'   no message is displayed. Defaults to \code{TRUE}.
+#'   suppressed when Java is missing or the installed Java version is too old.
+#'   Defaults to \code{TRUE}.
 #' @param startup Logical scalar indicating whether a diagnostic message should
 #'   be emitted as a package startup message when \code{silent = FALSE}.
-#'   If \code{TRUE}, the message
+#'   If \code{FALSE}, a regular message is emitted instead. This argument has
+#'   no effect when \code{silent = TRUE}.
+#' @return A logical scalar. \code{TRUE} indicates that Java 21 or newer was
+#'   found. \code{FALSE} indicates that Java was not found, its version could
+#'   not be determined, or its version is older than Java 21.
 #' @export
 
 check_java_version <- function(silent = TRUE, startup = TRUE) {

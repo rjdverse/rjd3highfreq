@@ -8,20 +8,25 @@ check_java_version(silent = TRUE, startup = TRUE)
 }
 \arguments{
 \item{silent}{Logical scalar indicating whether a message should be
-suppressed when the installed Java version is too old. If \code{TRUE},
-no message is displayed. Defaults to \code{TRUE}.}
+suppressed when Java is missing or the installed Java version is too old.
+Defaults to \code{TRUE}.}
 
 \item{startup}{Logical scalar indicating whether a diagnostic message should
 be emitted as a package startup message when \code{silent = FALSE}.
-If \code{TRUE}, the message}
+If \code{FALSE}, a regular message is emitted instead. This argument has
+no effect when \code{silent = TRUE}.}
+}
+\value{
+A logical scalar. \code{TRUE} indicates that Java 21 or newer was
+  found. \code{FALSE} indicates that Java was not found, its version could
+  not be determined, or its version is older than Java 21.
 }
 \description{
-Checks the currently installed Java version against the minimum Java
-version required by the package. Adopted from the rjd3jars package.
+Checks whether the Java executable found through \code{JAVA_HOME} or
+\code{PATH} satisfies the minimum Java version required by the package.
 }
 \details{
-If the installed Java version is equal to or greater than
-\code{minimal_java_version}, the function returns \code{TRUE}. Otherwise,
-it returns \code{FALSE} and, unless suppressed, displays a message
-describing the installed and required Java versions.
+If the installed Java version is equal to or greater than the required
+version, the function returns \code{TRUE}. Otherwise, it returns
+\code{FALSE} and, unless suppressed, displays a diagnostic message.
 }

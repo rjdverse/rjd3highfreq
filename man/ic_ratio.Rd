@@ -32,6 +32,9 @@ ic_ratio(
 
 \item{...}{additional arguments for trend adjustment. See ?henderson}
 }
+\value{
+A numeric. The IC-ratio.
+}
 \description{
 Compute IC-Ratio
 }
