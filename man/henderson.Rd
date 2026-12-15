@@ -22,7 +22,9 @@ A numeric array corresponding to the estimated trend.
 Apply Henderson linear filter
 }
 \examples{
+\dontshow{if (check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
 q <- x11plus(rjd3toolkit::ABS$X0.2.09.10.M, 12)
 
 henderson(q$decomposition$sa, 13)
+\dontshow{\}) # examplesIf}
 }

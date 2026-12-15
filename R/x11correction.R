@@ -20,7 +20,14 @@
 #'   \item{\code{correction_factors}}{Extreme value correction factors}
 #' }
 #'
-#' @examples
+#' @return
+#' A numeric matrix with two columns, \code{obs_weight} and
+#' \code{correction_factors}. If \code{series} is a \code{ts} object, the
+#' result is returned as a multivariate \code{ts} object with the corresponding
+#' time attributes. The number of rows corresponds to the observations in
+#' \code{series}.
+#'
+#' @examplesIf check_java_version(silent = TRUE)
 #' extreme_values_correction(rjd3toolkit::ABS$X0.2.09.10.M, 12)
 #'
 #' @export

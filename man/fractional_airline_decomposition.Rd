@@ -59,6 +59,7 @@ If `sn = TRUE`, the decomposition is restricted to two components only
 may fail for long series or high-frequency data due to memory constraints.
 }
 \examples{
+\dontshow{if (check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
 series <- rnorm(70)+100
 
 ### Example with a daily time series with a day-of-the-week effect
@@ -81,4 +82,5 @@ weekly <- rjd3highfreq::fractional_airline_decomposition(
                          by = "days",
                          length.out = length(series))
 )
+\dontshow{\}) # examplesIf}
 }

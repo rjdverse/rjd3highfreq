@@ -38,6 +38,7 @@ for smoothing a single numeric series with the JD+ stlplus|loess implementation.
 Also, it can handle time series with missing values.
 }
 \examples{
+\dontshow{if (check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
 q <- stlplus(
   series = rjd3toolkit::ABS$X0.2.09.10.M,
   period = 12
@@ -54,7 +55,7 @@ ts.plot(
   cbind(trend, smoothed_trend),
   col = c("black", "red")
 )
-
+\dontshow{\}) # examplesIf}
 }
 \seealso{
 \code{\link{stlplus}}, \code{\link{mstl}},
