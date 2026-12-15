@@ -23,7 +23,9 @@ This function performs a statistical test to determine whether data
 should be transformed to logarithmic scale or kept in level (original scale)
 }
 \examples{
+\dontshow{if (check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
 series <- rjd3toolkit::Retail$BookStores
 
 loglevel(series)
+\dontshow{\}) # examplesIf}
 }

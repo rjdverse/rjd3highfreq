@@ -28,12 +28,4 @@ This internal function retrieves a single component from a UCM
 (Unobserved Components Model) result object returned by the Java backend.
 The component can be specified either by name or by its integer code.
 }
-\examples{
-\dontrun{
-# Assume `jucm` is a UcarimaModel Java object
-
-# Extract the trend component
-trend <- .ucm_extract(jucm, "Trend")
-}
-}
 \keyword{internal}

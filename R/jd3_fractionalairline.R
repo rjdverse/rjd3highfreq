@@ -31,7 +31,7 @@
 #'
 #' @export
 #'
-#' @examples
+#' @examplesIf check_java_version(silent = TRUE)
 #' series <- rnorm(70)+100
 #'
 #' ### Example with a daily time series with a day-of-the-week effect
@@ -144,7 +144,7 @@ fractional_airline_decomposition <- function(series,
 #'
 #' @export
 #'
-#' @examples
+#' @examplesIf check_java_version(silent = TRUE)
 #' series <- rnorm(200)+100
 #' dual_season <- multi_airline_decomposition(
 #'   series,
@@ -258,7 +258,7 @@ multi_airline_decomposition <- function(series,
 #'
 #' @export
 #'
-#' @examples
+#' @examplesIf check_java_version(silent = TRUE)
 #' # Simulated examples with and without regressor
 #'set.seed(125)
 #'reg <- data.frame(

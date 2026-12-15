@@ -100,13 +100,14 @@ inner loop are completed. If \code{robust = FALSE}, nouterloop is set to 0,
 and ninnerloop is set to 2.
 }
 \examples{
+\dontshow{if (check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
 q <- mstl(
   series = rjd3toolkit::ABS$X0.2.09.10.M,
   period = c(12, 19)
 )
 
 plot(q)
-
+\dontshow{\}) # examplesIf}
 }
 \seealso{
 \code{\link{stlplus}}, \code{\link{plot.hf_decomposition}}
