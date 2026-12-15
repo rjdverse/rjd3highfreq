@@ -59,24 +59,22 @@ handle time series with missing values.
 ## Examples
 
 ``` r
+if (FALSE) { # check_java_version(silent = TRUE)
 q <- stlplus(
   series = rjd3toolkit::ABS$X0.2.09.10.M,
   period = 12
 )
-#> Error in rJava::.jcall("jdplus/stl/base/r/StlDecomposition", "Ljdplus/toolkit/base/api/math/matrices/Matrix;",     "stl", as.numeric(series), as.integer(period), as.logical(multiplicative),     as.integer(swindow), as.integer(twindow), as.integer(lwindow),     as.integer(sdegree), as.integer(tdegree), as.integer(ldegree),     as.integer(sjump), as.integer(tjump), as.integer(ljump),     as.integer(ninnerloop), as.integer(nouterloop), as.numeric(weight_threshold),     toupper(as.character(weight_function)), as.logical(legacy)): RcallMethod: cannot determine object class
 
 trend <- q$decomposition[, "t"]
-#> Error in q$decomposition: object of type 'closure' is not subsettable
 
 smoothed_trend <- loess(
   series = trend,
   window = 121
 )
-#> Error in .jcheck(): java.lang.UnsupportedClassVersionError: jdplus/stl/base/r/StlDecomposition has been compiled by a more recent version of the Java Runtime (class file version 65.0), this version of the Java Runtime only recognizes class file versions up to 61.0
 
 ts.plot(
   cbind(trend, smoothed_trend),
   col = c("black", "red")
 )
-#> Error: object 'trend' not found
+}
 ```

@@ -53,6 +53,14 @@ extreme_values_correction(
 
   boolean indicating if the extremities should be cleaned.
 
+## Value
+
+A numeric matrix with two columns, `obs_weight` and
+`correction_factors`. If `series` is a `ts` object, the result is
+returned as a multivariate `ts` object with the corresponding time
+attributes. The number of rows corresponds to the observations in
+`series`.
+
 ## Details
 
 The 'X11' Extreme Values Corrector is used to compute the tables b4,
@@ -71,6 +79,7 @@ b4g, b9, b9g, b17, b20, c17 and c20.
 ## Examples
 
 ``` r
+if (FALSE) { # check_java_version(silent = TRUE)
 extreme_values_correction(rjd3toolkit::ABS$X0.2.09.10.M, 12)
-#> Error in rJava::.jcall("jdplus/sa/base/api/DecompositionMode", "Ljdplus/sa/base/api/DecompositionMode;",     "valueOf", ifelse(multiplicative, "Multiplicative", "Additive")): RcallMethod: cannot determine object class
+}
 ```

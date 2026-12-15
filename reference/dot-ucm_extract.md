@@ -38,14 +38,3 @@ code.
 ## Value
 
 The requested component extracted from the UCM result.
-
-## Examples
-
-``` r
-if (FALSE) { # \dontrun{
-# Assume `jucm` is a UcarimaModel Java object
-
-# Extract the trend component
-trend <- .ucm_extract(jucm, "Trend")
-} # }
-```

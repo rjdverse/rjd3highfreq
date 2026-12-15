@@ -1,12 +1,11 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
 <url><loc>https://rjdverse.github.io/rjd3highfreq/404.html</loc></url>
-<url><loc>https://rjdverse.github.io/rjd3highfreq/LICENSE-text.html</loc></url>
 <url><loc>https://rjdverse.github.io/rjd3highfreq/articles/X11.html</loc></url>
-<url><loc>https://rjdverse.github.io/rjd3highfreq/articles/highfreq-workflow.html</loc></url>
 <url><loc>https://rjdverse.github.io/rjd3highfreq/articles/index.html</loc></url>
 <url><loc>https://rjdverse.github.io/rjd3highfreq/authors.html</loc></url>
 <url><loc>https://rjdverse.github.io/rjd3highfreq/index.html</loc></url>
 <url><loc>https://rjdverse.github.io/rjd3highfreq/news/index.html</loc></url>
+<url><loc>https://rjdverse.github.io/rjd3highfreq/reference/check_java_version.html</loc></url>
 <url><loc>https://rjdverse.github.io/rjd3highfreq/reference/dot-arima_extract.html</loc></url>
 <url><loc>https://rjdverse.github.io/rjd3highfreq/reference/dot-estimate_extended_airline.html</loc></url>
 <url><loc>https://rjdverse.github.io/rjd3highfreq/reference/dot-extended_airline_estimation.html</loc></url>

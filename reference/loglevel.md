@@ -34,8 +34,9 @@ model in levels and then the AICc of the model with logs
 ## Examples
 
 ``` r
+if (FALSE) { # check_java_version(silent = TRUE)
 series <- rjd3toolkit::Retail$BookStores
 
 loglevel(series)
-#> Error in rJava::.jcall("jdplus/highfreq/base/r/ExtendedAirlineProcessor",     "Ljdplus/highfreq/base/api/ExtendedAirlineSpec;", "spec",     rJava::.jarray(as.numeric(period)), as.integer(differencing),     as.logical(ar), as.logical(to_int)): RcallMethod: cannot determine object class
+}
 ```

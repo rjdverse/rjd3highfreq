@@ -51,3 +51,8 @@ plot(
 - col_3:
 
   Third time series color.
+
+## Value
+
+`NULL`, returned invisibly. The function is called for its side effect
+of producing a decomposition plot.

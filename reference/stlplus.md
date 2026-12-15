@@ -194,12 +194,12 @@ and ninnerloop is set to 2.
 ## Examples
 
 ``` r
+if (FALSE) { # check_java_version(silent = TRUE)
 decomp <- stlplus(
   series = rjd3toolkit::ABS$X0.2.09.10.M,
   period = 12
 )
-#> Error in .jcheck(): java.lang.UnsupportedClassVersionError: jdplus/highfreq/base/r/FractionalAirlineProcessor has been compiled by a more recent version of the Java Runtime (class file version 65.0), this version of the Java Runtime only recognizes class file versions up to 61.0
 
 plot(decomp)
-#> Error: object 'decomp' not found
+}
 ```

@@ -158,12 +158,13 @@ Two final warnings regarding seasonal estimation.
 
 Dagum, E. B. and S. Bianconcini (2008). The Henderson Smoother in
 Reproducing Kernel Hilbert Space. Journal of Business and Economic
-Statistics 26 (4), 536–545. <https://doi.org/10.1198/073500107000000322>
+Statistics 26 (4), 536–545.
+[doi:10.1198/073500107000000322](https://doi.org/10.1198/073500107000000322)
 
 Gasser, T. and H.-G. Müller (1979). Kernel Estimation of Regression
 Functions. In T. Gasser and M. Rosenblatt (Eds), Smoothing Techniques
 for Curve Estimation, 23–68. Heidelberg: Springer.
-<https://doi.org/10.1007/BFb0098489>
+[doi:10.1007/BFb0098489](https://doi.org/10.1007/BFb0098489)
 
 Grun-Rehomme, M., F. Guggemos and D. Ladiray (2018). Asymmetric Moving
 Averages Minimizing Phase Shift. In G. L. Mazzi, D. Ladiray and D. A.
@@ -173,7 +174,7 @@ Publications Office of the European Union.
 Proietti, T. and A. Luati (2008). Real Time Estimation in Local
 Polynomial Regression, with Application to Trend-Cycle Analysis. Annals
 of Applied Statistics 2 (4), 1523–1553.
-<https://doi.org/10.1214/08-AOAS195>
+[doi:10.1214/08-AOAS195](https://doi.org/10.1214/08-AOAS195)
 
 Webel, K. (2026). Some Thoughts on Modified X-11 Seasonal Adjustments
 for Time Series with Complex Seasonality. Deutsche Bundesbank Discussion
@@ -181,15 +182,16 @@ Paper XX/2026. Forthcoming
 
 Webel, K. and A. Smyk (2024). Seasonal Adjustment of Infra-Monthly Time
 Series with JDemetra+. Journal of Official Statistics 40 (4), 783–828.
-<https://doi.org/10.1177/0282423X241277602>
+[doi:10.1177/0282423X241277602](https://doi.org/10.1177/0282423X241277602)
 
 ## Examples
 
 ``` r
+if (FALSE) { # check_java_version(silent = TRUE)
 x11decomp  <- x11plus(
 series = rjd3toolkit::ABS$X0.2.09.10.M,
 period = 12,
 trend_horizon = 99
 )
-#> Error in rJava::.jcall("jdplus/x12plus/base/r/X11Decomposition", "Ljdplus/x12plus/base/r/X11Decomposition$Results;",     "process", as.numeric(series), as.numeric(period), multiplicative,     as.integer(trend_horizon), as.integer(trend_degree), tkernel,     asym, seas0, seas1, extreme_lsig, extreme_usig): RcallMethod: cannot determine object class
+}
 ```

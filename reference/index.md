@@ -2,6 +2,8 @@
 
 ## All functions
 
+- [`check_java_version()`](https://rjdverse.github.io/rjd3highfreq/reference/check_java_version.md)
+  : Check whether the installed Java version is supported
 - [`extreme_values_correction()`](https://rjdverse.github.io/rjd3highfreq/reference/extreme_values_correction.md)
   : 'X11' Extreme Values Corrector
 - [`find_outliers()`](https://rjdverse.github.io/rjd3highfreq/reference/find_outliers.md)

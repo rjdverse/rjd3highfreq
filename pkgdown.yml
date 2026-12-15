@@ -2,9 +2,8 @@ pandoc: 3.8.3
 pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
-  highfreq-workflow: highfreq-workflow.html
   X11: X11.html
-last_built: 2026-09-17T08:46Z
+last_built: 2026-12-15T15:37Z
 urls:
   reference: https://rjdverse.github.io/rjd3highfreq/reference
   article: https://rjdverse.github.io/rjd3highfreq/articles

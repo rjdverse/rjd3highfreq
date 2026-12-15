@@ -1,6 +1,8 @@
 # Changelog
 
-## rjd3highfreq 3.0.0
+## rjd3highfreq 3.0.1
+
+CRAN release: 2026-10-21
 
 All notable changes to this project will be documented in this file.
 

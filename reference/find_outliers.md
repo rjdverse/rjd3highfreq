@@ -88,8 +88,8 @@ Statistical Society B 55, 559-567. Solution proposed by Brian Monsell
 ## Examples
 
 ``` r
-
+if (FALSE) { # check_java_version(silent = TRUE)
 series <- rjd3toolkit::Exports$Malta
 find_outliers(series, critical_value = 3.5, types = c("LS", "WO"))
-#> Error in .jcheck(): java.lang.UnsupportedClassVersionError: jdplus/sa/base/api/DecompositionMode has been compiled by a more recent version of the Java Runtime (class file version 65.0), this version of the Java Runtime only recognizes class file versions up to 61.0
+}
 ```

@@ -85,6 +85,7 @@ constraints.
 ## Examples
 
 ``` r
+if (FALSE) { # check_java_version(silent = TRUE)
 series <- rnorm(70)+100
 
 ### Example with a daily time series with a day-of-the-week effect
@@ -96,7 +97,6 @@ weekday <- rjd3highfreq::fractional_airline_decomposition(
                          by = "days",
                          length.out = length(series))
 )
-#> Error in rJava::.jcall("jdplus/highfreq/base/r/FractionalAirlineProcessor",     "Ljdplus/highfreq/base/core/extendedairline/decomposition/LightExtendedAirlineDecomposition;",     "decompose", as.numeric(series), as.numeric(period), sn,     stde, as.integer(nbcasts), as.integer(nfcasts), as.numeric(eps),     as.numeric(deps)): RcallMethod: cannot determine object class
 
 ### Example with a weekly time series
 series <-  rnorm(200)+100
@@ -108,5 +108,5 @@ weekly <- rjd3highfreq::fractional_airline_decomposition(
                          by = "days",
                          length.out = length(series))
 )
-#> Error in .jcheck(): java.lang.UnsupportedClassVersionError: jdplus/highfreq/base/r/FractionalAirlineProcessor has been compiled by a more recent version of the Java Runtime (class file version 65.0), this version of the Java Runtime only recognizes class file versions up to 61.0
+}
 ```

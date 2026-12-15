@@ -36,9 +36,9 @@ A numeric array corresponding to the estimated trend.
 ## Examples
 
 ``` r
+if (FALSE) { # check_java_version(silent = TRUE)
 q <- x11plus(rjd3toolkit::ABS$X0.2.09.10.M, 12)
-#> Error in rJava::.jcall("jdplus/x12plus/base/r/X11Decomposition", "Ljdplus/x12plus/base/r/X11Decomposition$Results;",     "process", as.numeric(series), as.numeric(period), multiplicative,     as.integer(trend_horizon), as.integer(trend_degree), tkernel,     asym, seas0, seas1, extreme_lsig, extreme_usig): RcallMethod: cannot determine object class
 
 henderson(q$decomposition$sa, 13)
-#> Error in .jcheck(): java.lang.UnsupportedClassVersionError: jdplus/x12plus/base/r/X11Decomposition has been compiled by a more recent version of the Java Runtime (class file version 65.0), this version of the Java Runtime only recognizes class file versions up to 61.0
+}
 ```

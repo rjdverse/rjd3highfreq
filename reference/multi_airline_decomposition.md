@@ -89,6 +89,7 @@ If a single period is supplied, the function falls back to
 ## Examples
 
 ``` r
+if (FALSE) { # check_java_version(silent = TRUE)
 series <- rnorm(200)+100
 dual_season <- multi_airline_decomposition(
   series,
@@ -98,5 +99,5 @@ dual_season <- multi_airline_decomposition(
                          by = "days",
                          length.out = length(series))
 )
-#> Error in rJava::.jcall("jdplus/highfreq/base/r/FractionalAirlineProcessor",     "Ljdplus/highfreq/base/core/extendedairline/decomposition/LightExtendedAirlineDecomposition;",     "decompose", as.numeric(series), rJava::.jarray(period),     as.integer(ndiff), ar, stde, as.integer(nbcasts), as.integer(nfcasts),     as.numeric(eps), as.numeric(deps)): RcallMethod: cannot determine object class
+}
 ```

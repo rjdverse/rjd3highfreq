@@ -115,6 +115,7 @@ types and a critical value for the detection threshold.
 ## Examples
 
 ``` r
+if (FALSE) { # check_java_version(silent = TRUE)
 # Simulated examples with and without regressor
 set.seed(125)
 reg <- data.frame(
@@ -140,10 +141,8 @@ est <- fractional_airline_estimation(
    xreg = reg,
    series_time = data$date
 )
-#> Error in .jcall(obj = "jdplus/toolkit/base/api/math/matrices/Matrix",     returnSig = "Ljdplus/toolkit/base/api/math/matrices/Matrix;",     method = "of", .jarray(as.double(s)), as.integer(sdim[1]),     as.integer(sdim[2])): RcallMethod: cannot determine object class
 
 est
-#> Error: object 'est' not found
 
 est2 <- fractional_airline_estimation(
   data$series,
@@ -151,8 +150,7 @@ est2 <- fractional_airline_estimation(
   log = FALSE,
   series_time = data$date
 )
-#> Error in .jcheck(): java.lang.UnsupportedClassVersionError: jdplus/toolkit/base/api/math/matrices/Matrix has been compiled by a more recent version of the Java Runtime (class file version 65.0), this version of the Java Runtime only recognizes class file versions up to 61.0
 
 est2
-#> Error: object 'est2' not found
+}
 ```
