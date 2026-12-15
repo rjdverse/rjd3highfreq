@@ -254,7 +254,7 @@
 #' @return An object containing the log-level test results. First the AICc of the model in levels and then the AICc of the model with logs
 #' @export
 #'
-#' @examples
+#' @examplesIf check_java_version(silent = TRUE)
 #' series <- rjd3toolkit::Retail$BookStores
 #'
 #' loglevel(series)
@@ -319,8 +319,7 @@ loglevel <- function(input,
 #' Solution proposed by Brian Monsell (LBS), January 2022
 #' @export
 #'
-#' @examples
-#'
+#' @examplesIf check_java_version(silent = TRUE)
 #' series <- rjd3toolkit::Exports$Malta
 #' find_outliers(series, critical_value = 3.5, types = c("LS", "WO"))
 

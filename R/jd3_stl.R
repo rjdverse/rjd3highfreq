@@ -84,7 +84,7 @@
 #'
 #' @export
 #'
-#' @examples
+#' @examplesIf check_java_version(silent = TRUE)
 #' decomp <- stlplus(
 #'   series = rjd3toolkit::ABS$X0.2.09.10.M,
 #'   period = 12
@@ -253,7 +253,7 @@ stlplus <- function(series,
 #'
 #' @export
 #'
-#' @examples
+#' @examplesIf check_java_version(silent = TRUE)
 #' q <- mstl(
 #'   series = rjd3toolkit::ABS$X0.2.09.10.M,
 #'   period = c(12, 19)
@@ -406,7 +406,7 @@ mstl <- function(series,
 #'
 #' @export
 #'
-#' @examples
+#' @examplesIf check_java_version(silent = TRUE)
 #' q <- istl(
 #'   series = rjd3toolkit::ABS$X0.2.09.10.M,
 #'   period = c(12, 19)
@@ -524,7 +524,7 @@ istl <- function(series,
 #'
 #' @export
 #'
-#' @examples
+#' @examplesIf check_java_version(silent = TRUE)
 #' q <- stlplus(
 #'   series = rjd3toolkit::ABS$X0.2.09.10.M,
 #'   period = 12

@@ -58,9 +58,10 @@ This internal function performs automatic outlier detection in high-frequency
 time series using Extended Airline models.
 }
 \examples{
-
+\dontshow{if (check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
 series <- rjd3toolkit::Exports$Malta
 find_outliers(series, critical_value = 3.5, types = c("LS", "WO"))
+\dontshow{\}) # examplesIf}
 }
 \references{
 Outlier critical value using the Ljung algorithm as given in

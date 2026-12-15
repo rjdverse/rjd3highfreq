@@ -81,6 +81,7 @@ Automatic outlier detection can be enabled by specifying the outlier types
 and a critical value for the detection threshold.
 }
 \examples{
+\dontshow{if (check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
 # Simulated examples with and without regressor
 set.seed(125)
 reg <- data.frame(
@@ -117,4 +118,5 @@ est2 <- fractional_airline_estimation(
 )
 
 est2
+\dontshow{\}) # examplesIf}
 }

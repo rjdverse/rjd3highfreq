@@ -32,6 +32,13 @@ extreme_values_correction(
 
 \item{clean_extremities}{boolean indicating if the extremities should be cleaned.}
 }
+\value{
+A numeric matrix with two columns, \code{obs_weight} and
+\code{correction_factors}. If \code{series} is a \code{ts} object, the
+result is returned as a multivariate \code{ts} object with the corresponding
+time attributes. The number of rows corresponds to the observations in
+\code{series}.
+}
 \description{
 'X11' Extreme Values Corrector
 }
@@ -47,6 +54,7 @@ b4, b4g, b9, b9g, b17, b20, c17 and c20.
 }
 }
 \examples{
+\dontshow{if (check_java_version(silent = TRUE)) withAutoprint(\{ # examplesIf}
 extreme_values_correction(rjd3toolkit::ABS$X0.2.09.10.M, 12)
-
+\dontshow{\}) # examplesIf}
 }

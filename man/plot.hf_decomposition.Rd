@@ -32,6 +32,10 @@
 
 \item{col_3}{Third time series color.}
 }
+\value{
+\code{NULL}, returned invisibly. The function is called for its
+  side effect of producing a decomposition plot.
+}
 \description{
 Plot method for hf_decomposition objects
 }
